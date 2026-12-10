@@ -2,14 +2,13 @@
 
 @theme {
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Instrument Serif", ui-serif, Georgia, serif;
 
-  /* Paleta do EnglishBoost (theme_color do prototype/manifest.json) */
-  --color-brand-50: #eef2ff;
-  --color-brand-100: #e0e7ff;
-  --color-brand-600: #4f46e5;
-  --color-brand-700: #4338ca;
-  --color-streak: #f97316;
-  --color-xp: #10b981;
+  --color-ink: #0d0d0c;
+  --color-stone: #7a7673;
+  --color-silver: #b7b7b7;
+  --color-mist: #d4d5d7;
+  --color-bronze: #8e6d4a;
 }
 
 html {
@@ -18,5 +17,24 @@ html {
 }
 
 body {
-  @apply bg-white font-sans text-zinc-900 antialiased;
+  @apply bg-ink font-sans text-mist antialiased;
+}
+
+/* Palavras de destaque nos títulos: serifada itálica em bronze */
+h1 em,
+h2 em {
+  @apply font-display font-normal text-bronze italic;
+}
+
+::selection {
+  @apply bg-bronze text-ink;
+}
+
+:focus-visible {
+  @apply rounded-sm outline-2 outline-offset-4 outline-bronze;
+}
+
+/* Container das seções: largo, com respiro lateral que cresce com a tela */
+@utility wrap {
+  @apply mx-auto w-full max-w-[1600px] px-6 md:px-10 lg:px-16;
 }

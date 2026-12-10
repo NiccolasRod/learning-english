@@ -19,3 +19,20 @@ export const weeklyPlan = [
   { icon: Gamepad2, name: 'Game/Quiz', desc: 'Quiz interativo de vocabulário', time: '15 min' },
   { icon: RefreshCw, name: 'Revisão', desc: 'Repita flashcards e frases da semana', time: '20 min' },
 ]
+
+export const phrases = [
+  'Nice to meet you',
+  "Let's schedule a meeting",
+  'Where is the boarding gate?',
+  'Could you repeat that?',
+  "I'd like to check in",
+  'Let me share my screen',
+  'How much is it?',
+  'Looking forward to it',
+]
+
+// Fotos da videochamada do topo (Pexels, licença livre): pexels.com/photo/6325926 e pexels.com/photo/3762804
+export const heroImages = {
+  teacher: '/images/professor.jpg',
+  student: '/images/aluno.jpg',
+}
